@@ -10,7 +10,7 @@ A portfolio analytics project on the Kaggle "Financial Transactions Dataset" (ab
 
 ```bash
 uv pip install --python .venv/bin/python -r requirements.txt
-uv pip install --python .venv/bin/python -e /Users/teslim/TeslimWorkSpace/OneDrive-Connector   # data access
+uv pip install --python .venv/bin/python -e <path-to>/OneDrive-Connector   # data access
 
 # run one stage headless (stages must run in order the first time: each reads what the previous wrote)
 .venv/bin/jupyter nbconvert --to notebook --execute --inplace notebook/04-data-modelling-and-analytics/04-data-modelling-and-analytics.ipynb
